@@ -1,0 +1,52 @@
+VideoDownloader 使用说明
+========================
+
+【是什么】
+  Windows 下一键下载网络视频，尽量最高画质。
+  解压即用，无需安装 Node.js。
+
+【通用模式】
+  - B 站：BBDown（高清需扫码，会自动弹窗）
+  - 其他网站：yt-dlp（YouTube、抖音、Twitter 等）
+
+【目录说明】
+  VideoDownloader.exe   主程序
+  runtime/              运行库（勿删）
+  urls.example.txt      批量链接模板
+  output/hq/            视频保存位置（运行后自动创建）
+
+【快速开始】
+  1. 在本文件夹地址栏输入 cmd 回车
+  2. 运行（链接必须用英文双引号）：
+
+     VideoDownloader.exe "https://www.youtube.com/watch?v=xxx"
+     VideoDownloader.exe "https://www.bilibili.com/video/BVxxx"
+
+【批量下载】
+  1. 复制 urls.example.txt 为 urls.txt
+  2. 每行一个链接，# 开头为注释
+  3. 运行：VideoDownloader.exe -f urls.txt
+
+【B 站登录】
+  下载 B 站高清时会自动弹窗二维码。
+  也可提前登录：VideoDownloader.exe --login
+
+【视频保存在哪】
+  本文件夹 output/hq/
+
+【常见问题】
+  Q: PowerShell 报错 list=LL？
+  A: URL 必须加双引号：
+     VideoDownloader.exe "https://www.youtube.com/watch?v=xxx&list=LL"
+
+  Q: 找不到 runtime？
+  A: 确保 runtime 文件夹与 exe 在同一目录。
+
+  Q: 某网站下载失败？
+  A: 该站可能不被 yt-dlp 支持，或需要登录 Cookie。
+
+  Q: Windows 提示不安全？
+  A: 点「更多信息」→「仍要运行」。
+
+【更多文档】
+  开发者打包与 GitHub 发布说明见项目仓库 README.md 与 docs/ 目录。

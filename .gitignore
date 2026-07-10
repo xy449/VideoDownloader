@@ -1,0 +1,24 @@
+# PyInstaller
+build/
+app/VideoDownloader.spec
+app/__pycache__/
+*.pyc
+
+# 打包与运行产物（不上传 GitHub，通过 Releases 发 zip）
+runtime/
+output/
+tools/
+dist/*
+!dist/.gitkeep
+
+# 用户本地配置
+urls.txt
+
+# B 站登录隐私数据
+**/BBDown.data
+**/qrcode.png
+
+# 系统
+Thumbs.db
+Desktop.ini
+*.log

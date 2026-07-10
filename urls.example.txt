@@ -1,0 +1,5 @@
+# 每行一个链接，# 开头为注释
+# 复制本文件为 urls.txt 后填入链接
+
+https://www.youtube.com/watch?v=PARQ3SiETZs
+https://www.bilibili.com/video/BV1Fo4y1v7Pk/
