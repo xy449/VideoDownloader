@@ -2,6 +2,8 @@
 
 Windows 下一键下载网络视频的小工具。B 站走 BBDown，其他站点走 yt-dlp 通用模式，尽量下载最高可用画质。
 
+**[⬇️ 下载最新版（GitHub Releases）](https://github.com/xy449/VideoDownloader/releases/latest)**
+
 **平台：** Windows 10/11  
 **语言：** 命令行（cmd / PowerShell）
 
@@ -11,11 +13,9 @@ Windows 下一键下载网络视频的小工具。B 站走 BBDown，其他站点
 
 ### 1. 获取发布包
 
-在 GitHub **Releases** 页面下载：
+在 [GitHub Releases 页面](https://github.com/xy449/VideoDownloader/releases) 下载 **`VideoDownloader-portable.zip`**。
 
-```
-VideoDownloader-portable.zip
-```
+或直接打开 [最新版本](https://github.com/xy449/VideoDownloader/releases/latest) 下载。
 
 > 仓库内不含 zip（体积约 100 MB），请从 Releases 获取。
 
